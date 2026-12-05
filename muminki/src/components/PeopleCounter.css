@@ -1,0 +1,20 @@
+.people-counter {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+
+    height: 50px;
+
+    background: #495B46;
+    border: 1px solid #75836A;
+    border-radius: 66px;
+    padding: 0 5px;
+}
+
+.people-counter-count {
+    font-size: 1rem;
+    color: #75836A;
+    flex-grow: 1;
+    text-align: right;
+    color: #D9D5A6;
+}

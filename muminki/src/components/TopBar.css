@@ -1,0 +1,20 @@
+.top-bar {
+    background-color: #21292A;
+    width: 100%;
+    color: #F7F6EE;
+    min-height: 12vh;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+}
+
+.top-bar-title {
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.top-bar-subtitle {
+    font-size: 12px;
+    font-weight: 100;
+}
