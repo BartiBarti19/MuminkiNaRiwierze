@@ -14,8 +14,14 @@ import RealMap from './components/RealMap';
 import DownBar from './components/DownBar';
 import { useState } from 'react';
 
+export const PinStatus = Object.freeze({
+    UP: "up",
+    PLACED: "placed",
+    PICKED: "picked",
+});
+
 function App() {
-  var [ pinMarkerStatus, setPinMarkerStatus ] = useState(false);
+  var [ pinMarkerStatus, setPinMarkerStatus ] = useState(PinStatus.UP);
 
   return (
     <ThemeProvider theme={theme}>

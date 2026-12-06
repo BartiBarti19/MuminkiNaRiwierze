@@ -1,8 +1,9 @@
 import './PlaceMarkerButton.css'
 import plusImage from '../assets/plus.png'
+import { PinStatus } from '../App';
 
 function PlaceMarkerButton({pinMarkerStatus, onClick}) {
-    let placed = pinMarkerStatus ? 'placed' : ''
+    let placed = pinMarkerStatus !== PinStatus.UP ? 'placed' : ''
 
     return (
         <button onClick={onClick} className={`${placed} place-marker-button z-1000`}>

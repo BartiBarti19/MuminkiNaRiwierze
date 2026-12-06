@@ -2,6 +2,7 @@ import './RealMap.css'
 import 'leaflet/dist/leaflet.css';
 import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
 import { useState } from 'react';
+import { PinStatus } from '../App';
 
 
 function RealMap({pinMarkerStatus}) {
@@ -27,7 +28,7 @@ function RealMap({pinMarkerStatus}) {
                 </Marker>
             </MapContainer>
 
-            {pinMarkerStatus && <div className="center-marker">
+            {pinMarkerStatus === PinStatus.PLACED && <div className="center-marker">
                 📍
             </div>}
         </div>
