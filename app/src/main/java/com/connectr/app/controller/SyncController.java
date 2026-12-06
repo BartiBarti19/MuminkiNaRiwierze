@@ -3,6 +3,8 @@ package com.connectr.app.controller;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import com.connectr.app.dto.UploadRequest;
+import com.connectr.app.dto.UploadResponse;
 import com.connectr.app.entity.Tag;
 import com.connectr.app.service.TagService;
 
@@ -14,22 +16,24 @@ import org.springframework.web.bind.annotation.RequestBody;
 
 
 @RestController
-@RequestMapping("/tag")
-public class TagController {
+@RequestMapping("/sync")
+public class SyncController {
     
     private final TagService tagService;
 
-    public TagController(TagService tagService) {
+    public SyncController(TagService tagService) {
         this.tagService = tagService;
     }
 
-    @GetMapping
-    public List<Tag> getTags() {
-        return tagService.getAllTags();
+    @PostMapping
+    @RequestMapping("/upload")
+    public UploadResponse upload(@RequestBody UploadRequest request) {
+        return tagService.processUpload(request);
     }
 
-    @PostMapping
-    public Tag createTag(@RequestBody Tag new_tag) {       
+    @GetMapping
+    @RequestMapping("/download")
+    public Tag createTag(@RequestBody new_tag) {       
         return tagService.createTag(new_tag);
     }
     
