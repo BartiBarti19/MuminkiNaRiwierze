@@ -1,7 +1,20 @@
 .down-bar {
-    min-height: 140px;
+    min-height: 120px;
     border-radius: 30px 30px 0 0;
     background-color: #F7F6EE;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    z-index: 800;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.down-bar.active {
+    background-color: #21292A;
+}
+
+.down-bar .start-button {
+    margin-top: -40px;
 }
 
 .down-bar-text {
@@ -11,6 +24,7 @@
     font-size: 20px;
 
     color: #394B3A;
+    transition: opacity 0.3s ease;
 }
 
 .down-bar-subtext {
@@ -18,4 +32,9 @@
     line-height: 125%;
 
     color: #65705E;
+    transition: opacity 0.3s ease;
+}
+
+.down-bar.active .down-bar-text, .down-bar.active .down-bar-subtext {
+    opacity: 0;
 }

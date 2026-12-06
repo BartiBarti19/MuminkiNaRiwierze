@@ -1,5 +1,67 @@
-.add-marker-button-icon {
+.start-button {
     width: 80px;
     margin-top: -15px;
-    filter: drop-shadow(0 4px 5px rgba(0, 0, 0, 0.3));
+    
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 6px solid #F8F7EF;
+    background: #DCD9A9;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.35);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    position: relative;
+
+    transition: border-color 0.1s ease-in-out,
+                background-color 0.3s ease, transform 0.3s ease;
+}
+
+.plus {
+    background: #394B3A;
+    position: relative;
+    width: 32px;
+    height: 32px;
+    z-index: 1001;
+
+    transition: background-color 0.3s ease, transform 0.3s ease,
+                rotate 0.3s ease, transform 0.3s ease;
+}
+
+.start-button.active {
+    border-color: #394B3A;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.35);
+    background: #B45050;
+}
+
+.start-button.active .plus {
+    rotate: 45deg;
+    background: #FFD5D6;
+}
+
+.add-marker-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    pointer-events: none;
+    position: absolute;
+    bottom: -60px;
+    border-radius: 25px;
+    color: white;
+    font-size: 24px;
+    font-variant: small-caps;
+    left: 3%;
+
+    min-height: 60px;
+    width: 94%;
+    background-color: #61B3C3;
+    transition: bottom 0.3s ease, transform 0.3s ease;
+}
+
+.add-marker-button.active {
+    pointer-events: auto;
+    bottom: 15px;
 }
