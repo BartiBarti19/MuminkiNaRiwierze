@@ -6,11 +6,16 @@
     bottom: 0;
     width: 100%;
     z-index: 800;
-    transition: background-color 0.3s ease, transform 0.3s ease;
+    transition: background-color 0.3s ease, transform 0.3s ease,
+                min-height 0.3s ease;
 }
 
-.down-bar.placed {
+.down-bar.placed, .down-bar.picked {
     background-color: #21292A;
+}
+
+.down-bar.picked {
+    min-height: 375px;
 }
 
 .down-bar .place-marker-button {
@@ -37,4 +42,8 @@
 
 .down-bar.placed .down-bar-text, .down-bar.placed .down-bar-subtext {
     opacity: 0;
+}
+
+.down-bar.picked .down-bar-text, .down-bar.picked .down-bar-subtext {
+    display: none;
 }

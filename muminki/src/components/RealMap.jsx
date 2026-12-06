@@ -1,11 +1,14 @@
 import './RealMap.css'
 import 'leaflet/dist/leaflet.css';
-import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
-import { useState } from 'react';
+import { MapContainer, TileLayer, Marker, Popup, useMap } from 'react-leaflet';
 import { PinStatus } from '../App';
+import { useEffect } from 'react';
+import MapInteractions from './MapInteractions';
 
 
 function RealMap({pinMarkerStatus}) {
+    let interactable = pinMarkerStatus !== PinStatus.PICKED;
+
     return (
         <div className="map-wrapper">
             <MapContainer
@@ -23,12 +26,14 @@ function RealMap({pinMarkerStatus}) {
                     maxNativeZoom={19}
                 />
 
+                <MapInteractions enabled={interactable}/>
+
                 <Marker position={[52.2297, 21.0122]}>
                     <Popup>Warsaw</Popup>
                 </Marker>
             </MapContainer>
 
-            {pinMarkerStatus === PinStatus.PLACED && <div className="center-marker">
+            {pinMarkerStatus !== PinStatus.UP && <div className="center-marker">
                 📍
             </div>}
         </div>

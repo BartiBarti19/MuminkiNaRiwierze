@@ -6,7 +6,7 @@ function PlaceMarkerButton({pinMarkerStatus, onClick}) {
     let placed = pinMarkerStatus !== PinStatus.UP ? 'placed' : ''
 
     return (
-        <button onClick={onClick} className={`${placed} place-marker-button z-1000`}>
+        <button onClick={onClick} className={`${placed} place-marker-button`}>
             <div className='plus'
             style={{
                 mask: `url("${plusImage}") center / contain no-repeat`,

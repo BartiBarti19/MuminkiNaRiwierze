@@ -1,6 +1,8 @@
 .place-marker-button {
     width: 80px;
     margin-top: -15px;
+
+    z-index: 1000;
     
     aspect-ratio: 1;
     border-radius: 50%;

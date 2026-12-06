@@ -6,6 +6,12 @@ html {
 
 html, body, #root {
     font-family: 'Roboto', sans-serif !important;
+    height: 100%;
+    
+    margin: 0;
+    overflow-y: hidden;
+    overflow-x: hidden;
+    overscroll-behavior-x: none;
 }
 
 html, body, #root {
