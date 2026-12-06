@@ -10,6 +10,12 @@
                 min-height 0.3s ease;
 }
 
+.emergency-selector {
+    position: absolute;
+    width: 100%;
+    top: 30px;
+}
+
 .down-bar.placed, .down-bar.picked {
     background-color: #21292A;
 }

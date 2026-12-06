@@ -15,3 +15,16 @@
     pointer-events: none;
     width: 32px;
 }
+
+.smooth-appear {
+    animation: appear 0.4s ease-out;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}

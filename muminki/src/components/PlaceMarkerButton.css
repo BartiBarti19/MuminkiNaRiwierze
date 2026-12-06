@@ -64,7 +64,7 @@
     transition: bottom 0.3s ease, transform 0.3s ease;
 }
 
-.add-marker-button.placed {
+.add-marker-button.placed, .add-marker-button.picked {
     pointer-events: auto;
     bottom: 15px;
 }
