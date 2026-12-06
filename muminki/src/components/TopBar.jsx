@@ -5,7 +5,7 @@ function TopBar() {
     return (
         <header className="top-bar">
             <div>
-                <h1 className="top-bar-title">London</h1>
+                <h1 className="top-bar-title">Connectr</h1>
                 <p className="top-bar-subtitle">See what's happening around you</p>
             </div>
 
