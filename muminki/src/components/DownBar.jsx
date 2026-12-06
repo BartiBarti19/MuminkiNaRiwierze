@@ -1,4 +1,4 @@
-import AddMarkerButton from './AddMarkerButton';
+import PlaceMarkerButton from './PlaceMarkerButton.jsx';
 import './DownBar.css'
 
 function DownBar({pinMarkerStatus, setPinMarkerStatus}) {
@@ -6,19 +6,19 @@ function DownBar({pinMarkerStatus, setPinMarkerStatus}) {
         setPinMarkerStatus(!pinMarkerStatus)
     }
 
-    let active = pinMarkerStatus ? 'active' : ''
+    let placed = pinMarkerStatus ? 'placed' : ''
 
     return (
-        <div className={`${active} flex flex-col down-bar`}>
+        <div className={`${placed} flex flex-col down-bar`}>
             <div className="flex justify-center items-start">
-                <AddMarkerButton 
+                <PlaceMarkerButton 
                     pinMarkerStatus={pinMarkerStatus} 
                     onClick={onMarkerClick}
                 />
             </div>
             <div className="down-bar-text flex justify-center items-start">Dodaj znacznik</div>
             <div className="down-bar-subtext flex justify-center items-start">Kliknij, aby zaznaczyć miejsce na mapie</div>
-            <button className={`${active} add-marker-button`}>dodaj</button>
+            <button className={`${placed} add-marker-button`}>dodaj</button>
         </div>
     )
 }

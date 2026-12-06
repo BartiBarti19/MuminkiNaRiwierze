@@ -9,11 +9,11 @@
     transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
-.down-bar.active {
+.down-bar.placed {
     background-color: #21292A;
 }
 
-.down-bar .start-button {
+.down-bar .place-marker-button {
     margin-top: -40px;
 }
 
@@ -35,6 +35,6 @@
     transition: opacity 0.3s ease;
 }
 
-.down-bar.active .down-bar-text, .down-bar.active .down-bar-subtext {
+.down-bar.placed .down-bar-text, .down-bar.placed .down-bar-subtext {
     opacity: 0;
 }

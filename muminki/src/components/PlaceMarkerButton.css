@@ -1,4 +1,4 @@
-.start-button {
+.place-marker-button {
     width: 80px;
     margin-top: -15px;
     
@@ -30,13 +30,13 @@
                 rotate 0.3s ease, transform 0.3s ease;
 }
 
-.start-button.active {
+.place-marker-button.placed {
     border-color: #394B3A;
     box-shadow: 0 4px 4px rgba(0, 0, 0, 0.35);
     background: #B45050;
 }
 
-.start-button.active .plus {
+.place-marker-button.placed .plus {
     rotate: 45deg;
     background: #FFD5D6;
 }
@@ -52,6 +52,7 @@
     border-radius: 25px;
     color: white;
     font-size: 24px;
+    font-weight: 700;
     font-variant: small-caps;
     left: 3%;
 
@@ -61,7 +62,7 @@
     transition: bottom 0.3s ease, transform 0.3s ease;
 }
 
-.add-marker-button.active {
+.add-marker-button.placed {
     pointer-events: auto;
     bottom: 15px;
 }
